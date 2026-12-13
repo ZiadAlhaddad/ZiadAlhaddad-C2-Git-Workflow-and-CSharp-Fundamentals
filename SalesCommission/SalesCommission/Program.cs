@@ -14,6 +14,8 @@ if (isValid)
 {
     // ========== CALCULATIONS ==========
     decimal netSales = grossSales - returnedProducts;
+    decimal targetAchievement = (netSales / monthlyTarget) * 100m;
+
 
     //   net sales (T1) · commission (T3)
     //   return rate + penalty (T4)
