@@ -83,6 +83,13 @@ if (isValid)
     }
 
     decimal finalCommission = originalCommission - commissionDeduction;
+    decimal performanceBonus = 0m;
+    if (targetAchievement >= 150m && returnRate <= 5m)
+    {
+        performanceBonus = 2000m;
+    }
+    decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
+
 
     //   net sales (T1) · commission (T3)
     //   return rate + penalty (T4)
@@ -96,6 +103,9 @@ if (isValid)
     Console.WriteLine($"Net Sales : {netSales:N2} EGP");
     Console.WriteLine($"Monthly Target : {monthlyTarget:N2} EGP");
     Console.WriteLine($"Target Achievement : {targetAchievement:N2}%");
+    Console.WriteLine($"Performance Bonus : {performanceBonus:N2} EGP");
+    Console.WriteLine($"Final Compensation : {finalCompensation:N2} EGP");
+
 
 
 }

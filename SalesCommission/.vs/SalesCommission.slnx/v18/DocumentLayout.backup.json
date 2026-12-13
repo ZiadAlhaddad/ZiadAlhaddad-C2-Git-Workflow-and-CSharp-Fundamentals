@@ -24,7 +24,11 @@
               "RelativeDocumentMoniker": "SalesCommission\\Program.cs",
               "ToolTip": "C:\\Users\\CS\\Desktop\\Project\\ZiadAlhaddad-C2-Git-Workflow-and-CSharp-Fundamentals\\SalesCommission\\SalesCommission\\Program.cs*",
               "RelativeToolTip": "SalesCommission\\Program.cs*",
+<<<<<<< HEAD
               "ViewState": "AgIAADkAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+=======
+              "ViewState": "AgIAAEIAAAAAAAAAAAAswFkAAAAAAAAAAAAAAA==",
+>>>>>>> feature/bonus
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T14:28:24.404Z",
               "EditorCaption": "",
