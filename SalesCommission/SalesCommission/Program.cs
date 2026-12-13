@@ -10,6 +10,27 @@ bool isValid = true;
 string errorMessage = "";
 
 //   the checks (Task 2)
+if (basicSalary < 0)
+{
+    isValid = false;
+    errorMessage = "Error: Basic salary cannot be negative.";
+}
+else if (grossSales < 0)
+{
+    isValid = false;
+    errorMessage = "Error: Gross sales cannot be negative.";
+}
+else if (returnedProducts < 0)
+{
+    isValid = false;
+    errorMessage = "Error: Returned products value cannot be negative.";
+}
+else if (returnedProducts > grossSales)
+{
+    isValid = false;
+    errorMessage = "Error: Returned products value cannot exceed gross sales.";
+}
+
 if (isValid)
 {
     // ========== CALCULATIONS ==========
