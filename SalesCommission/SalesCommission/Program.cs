@@ -89,7 +89,23 @@ if (isValid)
         performanceBonus = 2000m;
     }
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
-
+    string performanceStatus;
+    if (targetAchievement >= 150m)
+    {
+        performanceStatus = "Outstanding";
+    }
+    else if (targetAchievement >= 100m)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (targetAchievement >= 50m)
+    {
+        performanceStatus = "Below Target";
+    }
+    else
+    {
+        performanceStatus = "Needs Improvement";
+    }
 
     //   net sales (T1) · commission (T3)
     //   return rate + penalty (T4)
@@ -105,6 +121,7 @@ if (isValid)
     Console.WriteLine($"Target Achievement : {targetAchievement:N2}%");
     Console.WriteLine($"Performance Bonus : {performanceBonus:N2} EGP");
     Console.WriteLine($"Final Compensation : {finalCompensation:N2} EGP");
+    Console.WriteLine($"Performance Status : {performanceStatus}");
 
 
 
