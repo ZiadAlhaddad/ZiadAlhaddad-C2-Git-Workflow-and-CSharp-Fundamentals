@@ -61,7 +61,27 @@ if (isValid)
     }
 
     decimal originalCommission = netSales * commissionRate / 100m;
+    decimal returnRate;
+    if (grossSales == 0m)
+    {
+        returnRate = 0m;
+    }
+    else
+    {
+        returnRate = (returnedProducts / grossSales) * 100m;
+    }
 
+    decimal commissionDeduction;
+    if (returnRate > 10m)
+    {
+        commissionDeduction = originalCommission * 50m / 100m;
+    }
+    else
+    {
+        commissionDeduction = 0m;
+    }
+
+    decimal finalCommission = originalCommission - commissionDeduction;
 
     //   net sales (T1) · commission (T3)
     //   return rate + penalty (T4)
