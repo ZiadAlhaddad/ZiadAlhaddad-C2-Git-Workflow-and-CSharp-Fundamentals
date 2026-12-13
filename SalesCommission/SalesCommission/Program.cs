@@ -70,6 +70,7 @@ if (isValid)
     {
         returnRate = (returnedProducts / grossSales) * 100m;
     }
+    //
 
     decimal commissionDeduction;
     if (returnRate > 10m)
