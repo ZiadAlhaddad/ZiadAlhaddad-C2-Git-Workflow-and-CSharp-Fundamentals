@@ -1,5 +1,30 @@
-﻿string employeeName = "Mona Adel";
+﻿// ========== EMPLOYEE DATA ==========
+string employeeName = "Mona Adel";
 decimal basicSalary = 8000m;
 decimal grossSales = 210000m;
 decimal returnedProducts = 6000m;
 decimal monthlyTarget = 120000m;
+// ========== VALIDATION ==========
+
+bool isValid = true;
+string errorMessage = "";
+
+//   the checks (Task 2)
+if (isValid)
+{
+    // ========== CALCULATIONS ==========
+    decimal netSales = grossSales - returnedProducts;
+
+    //   net sales (T1) · commission (T3)
+    //   return rate + penalty (T4)
+    //   bonus + final compensation (T5)
+    // ========== REPORT ==========
+    Console.WriteLine($"Employee Name : {employeeName}");
+    Console.WriteLine($"Net Sales : {netSales:N2} EGP");
+
+}
+else
+{
+    //   print errorMessage
+}
+
